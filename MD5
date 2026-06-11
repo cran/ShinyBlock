@@ -1,0 +1,14 @@
+197e6e8ebefd7ef9e5b4e351686ef171 *DESCRIPTION
+fe29d42c147d57b93f52ac735057fedf *LICENSE
+899b6951a009dab7f88da248ec3ab981 *NAMESPACE
+109428f10b6bc263da97723f8c873ae6 *R/install_dependencies.R
+ffe337b044d5490b6760ec664852f956 *R/run_app.R
+d95cc69dd7142099bade2f12e0c2c330 *build/vignette.rds
+eb5750efd0803d72ef7aa4d68186b150 *inst/doc/Introduction.R
+b309647bf7bba54e419e3c9c82c9fbc8 *inst/doc/Introduction.Rmd
+6d5c329a9f1f576782d683c4dbed2f51 *inst/doc/Introduction.html
+2a9948be8a021725694a913d487d9cf3 *inst/python/blockchain_engine.py
+e913bad4681e91e05f1f999f31ceb7a9 *inst/shiny/app.R
+60d02420504d337c1d5fc018b9a2bd78 *man/install_blockchain_deps.Rd
+829b2972f7e1b08befba1952021473d6 *man/launch_blockchain.Rd
+b309647bf7bba54e419e3c9c82c9fbc8 *vignettes/Introduction.Rmd
